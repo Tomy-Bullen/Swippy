@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Geogrotesque Cyr';
+    src: url('fonts/GeogrotesqueCyr-Medium.woff2') format('woff2'),
+        url('fonts/GeogrotesqueCyr-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: optional;
+}
+
+@font-face {
+    font-family: 'Geogrotesque Cyr';
+    src: url('fonts/GeogrotesqueCyr-Bold.woff2') format('woff2'),
+        url('fonts/GeogrotesqueCyr-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: optional;
+}
+
