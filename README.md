@@ -42,9 +42,8 @@ We also gonna be adding to this, Simliar to Wplace which by the way, It can rele
 around for any certain buildings, hotels (Lodge, Hut) [LGBTQ/Gay], motels, shops, home/house, apartment, restaurants, supermarkets, hosptials, Cafe store, Botanic Garden, Cemetery, Bar club, Warehouse, Cinema place, Museum, Camping area, Walk track, schools, Train Stations, Gas Stations, parks, mountains, lakes (river, sea), Island, Chruchs, forest, town centre national park, highway road, expressway (motorway/interstate), beach (seaside), Golf club course, Sports and Event Centre, Public toliets, Events, University, Tourist Attraction (Gays and LGBTQs only allowed), Gay entertainment place, Airport, Regional Park, Fast Food place And Cuisine.
 
 We're introducing our first introduction video to make by building a different website by someone else like google!
-<iframe width="420" height="315"
-src="https://www.youtube.com/watch?v=6xyJIgxhChU">
-</iframe>
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6xyJIgxhChU?si=RXdp9t-7rPgOR7q6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 We'll added on some new cool features for videos, images, games & musics which will put into the results supporting Animations, GIFs, Submitted games, Memes, clips, etc. See you in the next update Buddy!
 
