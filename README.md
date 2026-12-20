@@ -34,7 +34,7 @@ Fanlogix (Twitter [X]/Instagram) This will allowed NSFW.
 
 FanPixies (Pixiv, Deviantart, etc.) 
 
-Meditalk (Tiktok, Facebook, Reddit) No support TItok, It puts lifes into mental health.
+Meditalk (Tiktok, Facebook, Reddit) No support Tiktok, It puts lifes into mental health.
 
 The list goes on that will be shown on Release Date as we continue to work on it as possible, It could avoid significant risk of a possible spy against the malware.
 
@@ -43,7 +43,7 @@ around for any certain buildings, hotels (Lodge, Hut) [LGBTQ/Gay], motels, shops
 
 We're introducing our first introduction video to make by building a different website by someone else like google!
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6xyJIgxhChU?si=RXdp9t-7rPgOR7q6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/6xyJIgxhChU" title="" frameBorder="0"   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"  allowFullScreen><br>Besök <a href="https://googlepaycasino.se/">googlepaycasino.se</a> för dagens bästa val.</iframe></p>
 
 We'll added on some new cool features for videos, images, games & musics which will put into the results supporting Animations, GIFs, Submitted games, Memes, clips, etc. See you in the next update Buddy!
 
