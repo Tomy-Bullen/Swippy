@@ -43,7 +43,7 @@ around for any certain buildings, hotels (Lodge, Hut) [LGBTQ/Gay], motels, shops
 
 We're introducing our first introduction video to make by building a different website by someone else like google!
 
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/6xyJIgxhChU" title="" frameBorder="0"   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"  allowFullScreen><br>Besök <a href="https://googlepaycasino.se/">googlepaycasino.se</a> för dagens bästa val.</iframe></p>
+[![First UPDATE video has announced (Week 1)](https://markdown-videos-api.jorgenkh.no/youtube/6xyJIgxhChU?width=480&height=270)](https://youtu.be/6xyJIgxhChU)
 
 We'll added on some new cool features for videos, images, games & musics which will put into the results supporting Animations, GIFs, Submitted games, Memes, clips, etc. See you in the next update Buddy!
 
